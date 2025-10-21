@@ -1,0 +1,171 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #fdf3e9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+  color: #3e2723;
+}
+
+#root {
+  height: 100%;
+  width: 90%;
+  margin: 0 auto;
+}
+
+/* Shared Layout */
+.orders-page,
+.reservation-page {
+  padding: 2rem;
+  background-color: #fdf3e9;
+}
+
+/* Headings */
+.orders-page h1,
+.reservation-page h1 {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: #5c3d2e;
+  text-align: center;
+}
+
+/* Tabs */
+.order-tabs,
+.reservation-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  justify-content: center;
+}
+
+.order-tabs button,
+.reservation-tabs button {
+  padding: 0.5rem 1.25rem;
+  border-radius: 12px;
+  border: 1px solid #e5c1a2;
+  background-color: #fff8f3;
+  color: #5c3d2e;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  font-weight: 500;
+  box-shadow: 1px 1px 4px rgba(0,0,0,0.05);
+}
+
+.order-tabs button:hover,
+.reservation-tabs button:hover {
+  background-color: #f3dac0;
+}
+
+.order-tabs button.active,
+.reservation-tabs button.active {
+  background-color: #eab998;
+  color: #fff;
+  font-weight: 600;
+}
+
+/* Status Buttons */
+.status-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.status-btn {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 1px solid #e5c1a2;
+  background-color: #fff8f3;
+  color: #5c3d2e;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  font-size: 0.85rem;
+}
+
+.status-btn:hover {
+  background-color: #f3dac0;
+}
+
+.status-btn.active-status {
+  background-color: #eab998;
+  color: white;
+  font-weight: 600;
+  border-color: #d39670;
+}
+
+/* Table Styles */
+.orders-table,
+.reservation-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(92, 61, 46, 0.08);
+  margin-top: 1rem;
+}
+
+.orders-table th,
+.reservation-table th {
+  background-color: #eab998;
+  color: #3e2723;
+  font-weight: 600;
+  padding: 1rem;
+  text-align: left;
+}
+
+.orders-table td,
+.reservation-table td {
+  padding: 0.75rem 1rem;
+  border: 1px solid #eee3d9;
+}
+
+.orders-table tr:hover,
+.reservation-table tr:hover {
+  background-color: #fdf0e4;
+}
+
+.orders-table .empty-row,
+.reservation-table .empty-row {
+  text-align: center;
+  padding: 1.5rem;
+  color: #8e8e8e;
+  font-style: italic;
+}
+
+/* Action Button */
+.action {
+  padding: 0.5rem 1.25rem;
+  border-radius: 10px;
+  border: 1px solid #e5c1a2;
+  background-color: #fff8f3;
+  color: #5c3d2e;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-weight: 500;
+}
+
+/* Responsive Tweaks */
+@media (max-width: 768px) {
+  .orders-table,
+  .reservation-table {
+    font-size: 0.9rem;
+  }
+
+  .order-tabs,
+  .reservation-tabs {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .status-buttons {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,234 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --coffee-bg: #fff9f5;
+  --coffee-text: #4e3d30;
+  --coffee-accent: #dcbfa6;
+  --coffee-highlight: #f8e8da;
+  --coffee-light: #f4e3d3;
+  --coffee-shadow: rgba(0, 0, 0, 0.07);
+  --coffee-alt-bg: #f0e6dc; /* slightly different beige */
+  --coffee-alt-bg2: #e8d9c3; /* another warm tone */
+  --font: 'Segoe UI', sans-serif;
+}
+
+.about-page {
+  width: 100%;
+  font-family: var(--font);
+  color: var(--coffee-text);
+}
+
+/* Section wrappers with different bg colors and spacing */
+.section {
+  max-width: 1200px;
+  margin: 3rem auto;
+  padding: 3rem 2rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px var(--coffee-shadow);
+  animation: fadeIn 1s ease-in;
+}
+
+.intro-section {
+  background-color: var(--coffee-bg);
+}
+
+.mission-section {
+  background-color: var(--coffee-alt-bg);
+}
+
+.team-section {
+  background-color: var(--coffee-alt-bg2);
+}
+
+/* Centered content max width */
+.content-wrapper {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Title styles */
+.about-page .title {
+  font-size: 2.8rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  font-weight: bold;
+  position: relative;
+  animation: slideInTop 0.7s ease-out;
+  color: var(--coffee-text);
+}
+
+.about-page .title::after {
+  content: '';
+  display: block;
+  margin: 1rem auto 0;
+  width: 60px;
+  height: 4px;
+  background: var(--coffee-accent);
+  border-radius: 2px;
+}
+
+/* Lead paragraph */
+.about-page .lead {
+  font-size: 1.2rem;
+  margin-bottom: 2.5rem;
+  line-height: 1.8;
+  text-align: center;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  color: #5a4336;
+  animation: fadeIn 1.2s ease-in;
+}
+
+/* General paragraph and ul */
+.about-page p,
+.about-page ul {
+  font-size: 1.05rem;
+  color: #5f4a3c;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+/* Mission list bigger and spaced nicely */
+.mission-list {
+  list-style: disc inside;
+  font-size: 1.3rem;
+  line-height: 1.8;
+  max-width: 700px;
+  margin: 1rem auto 0 auto;
+  color: #5f4a3c;
+  text-align: left;
+  padding-left: 1rem;
+}
+
+/* Team grid styling */
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+
+/* Individual team card styling */
+.team-card {
+  background-color: var(--coffee-highlight);
+  border-radius: 12px;
+  padding: 1.5rem 1rem;
+  box-shadow: 0 6px 15px var(--coffee-shadow);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Team photos */
+.team-photo {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+  border: 3px solid var(--coffee-accent);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Name and role styling */
+.team-card strong {
+  display: block;
+  font-size: 1.1rem;
+  margin-bottom: 0.3rem;
+  color: var(--coffee-text);
+}
+
+.team-card p {
+  font-size: 0.95rem;
+  color: #5f4a3c;
+  margin: 0.15rem 0;
+  line-height: 1.4;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInTop {
+  from {
+    transform: translateY(-40px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-page .title {
+    font-size: 2.2rem;
+  }
+
+  .about-page .lead {
+    font-size: 1.05rem;
+    padding: 0 1rem;
+  }
+
+  .team-card {
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .section {
+    padding: 2rem 1rem;
+  }
+
+  .about-page .title {
+    font-size: 1.85rem;
+  }
+
+  .about-page .lead {
+    font-size: 0.95rem;
+  }
+
+  .about-page h2 {
+    font-size: 1.4rem;
+  }
+
+  .mission-list {
+    font-size: 1.1rem;
+  }
+
+  .team-photo {
+    width: 90px;
+    height: 90px;
+  }
+
+  .team-card {
+    padding: 1rem 0.5rem;
+  }
+}
+@media (max-width: 600px) {
+  .team-grid {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  }
+
+  .team-card {
+    padding: 1.2rem 0.8rem;
+  }
+} 

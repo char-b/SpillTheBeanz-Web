@@ -1,0 +1,214 @@
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #fff8f1;
+  -webkit-font-smoothing: antialiased;
+}
+
+.auth-page-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, #f6f4f0, #dfd3c3); /* optional gradient background */
+  padding: 20px;
+}
+
+.auth-container {
+  background-color: #fff;
+  padding: 30px 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 450px;
+}
+
+.form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #5c4033; /* theme brown */
+  font-size: 28px;
+}
+
+.input-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  padding: 10px 15px;
+  border-radius: 10px;
+  background-color: #f9f9f9;
+}
+
+.input-box input,
+.input-box select {
+  flex: 1;
+  border: none;
+  background: transparent;
+  font-size: 16px;
+  outline: none;
+}
+
+.checkbox-container {
+  display: flex;
+  align-items: center;
+  margin: 15px 0;
+  font-size: 14px;
+}
+
+.checkbox-container input {
+  margin-right: 10px;
+}
+
+button[type='submit'] {
+  width: 100%;
+  padding: 12px;
+  background-color: #5c4033;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button[type='submit']:hover {
+  background-color: #3e2c22;
+}
+
+.toggle-auth {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.toggle-auth button {
+  background: none;
+  border: none;
+  color: #5c4033;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.signup-promo h4 {
+  text-align: center;
+  color: #5c4033;
+  margin: 10px 0;
+  font-weight: normal;
+}
+
+/* Centering the login form */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  background: #fff8f1;
+  padding: 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 420px;
+  margin: 2rem auto;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-form:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+}
+
+/* Input container styling */
+.login-form > div {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: white;
+  border: 1px solid #d7ccc8;
+  padding: 0.75rem 1rem;
+  border-radius: 12px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-form > div:focus-within {
+  border-color: #5d4037;
+  box-shadow: 0 0 0 3px rgba(93, 64, 55, 0.1);
+}
+
+/* Icon styling */
+.login-form svg {
+  color: #5d4037;
+  font-size: 1.2rem;
+}
+
+/* Input styling */
+.login-form input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 0.95rem;
+  color: #3e2723;
+}
+
+.login-form input::placeholder {
+  color: #a1887f;
+}
+
+/* Error message styling */
+.login-form .error {
+  color: #d32f2f;
+  font-size: 0.85rem;
+  text-align: center;
+  margin: 0;
+  padding: 0.5rem;
+  background-color: #ffe4c4;
+  border-radius: 8px;
+}
+
+/* Submit button styling */
+.login-form button[type="submit"] {
+  background-color: #5d4037;
+  color: white;
+  border: none;
+  padding: 0.875rem;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.login-form button[type="submit"]:hover {
+  background-color: #3e2723;
+  transform: translateY(-2px);
+}
+
+.login-form button[type="submit"]:active {
+  transform: translateY(0);
+}
+
+.error-message {
+  color: red;
+  font-size: 0.9rem;
+  margin-top: 4px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .login-form {
+    padding: 1.5rem;
+    margin: 1rem;
+    max-width: 100%;
+  }
+
+  .login-form > div {
+    padding: 0.65rem 0.85rem;
+  }
+
+  .login-form button[type="submit"] {
+    padding: 0.75rem;
+    font-size: 0.95rem;
+  }
+}

@@ -1,0 +1,37 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.track-container {
+  padding: 2rem;
+  text-align: center;
+}
+
+.status-stepper {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.step {
+  padding: 0.5rem 1rem;
+  border-radius: 1rem;
+  background-color: #ddd;
+  transition: all 0.3s ease-in-out;
+}
+
+.step.active {
+  background-color: #f7c04a;
+  font-weight: bold;
+}
+
+.step.completed {
+  background-color: #90ee90;
+}
+
+.status-text {
+  font-size: 1.2rem;
+}

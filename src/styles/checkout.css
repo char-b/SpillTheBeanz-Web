@@ -1,0 +1,130 @@
+.checkout-container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.checkout-container h2 {
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.summary {
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+}
+
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.summary-total {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin-top: 0.75rem;
+}
+
+.payment-options h3 {
+  margin-bottom: 0.5rem;
+}
+
+.payment-options label {
+  display: block;
+  margin-bottom: 0.5rem;
+  cursor: pointer;
+}
+
+.pay-btn {
+  display: block;
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background: #583c2e;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.pay-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.payment-result {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.payment-result.success h2 {
+  color: green;
+}
+
+.payment-result.failure h2 {
+  color: red;
+}
+
+.continue-link,
+.retry-link {
+  display: inline-block;
+  margin-top: 1rem;
+  color: #583c2e;
+  text-decoration: underline;
+}
+
+.checkout-summary {
+  margin-top: 2rem;
+  border-top: 1px solid #ddd;
+  padding-top: 1rem;
+}
+
+/* ---------- Payment form styles ---------- */
+.payment-gateway {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.payment-total {
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.payment-form .form-group {
+  margin-bottom: 1rem;
+}
+
+.payment-form label {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.payment-form input {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.payment-form .form-row {
+  display: flex;
+  gap: 1rem;
+}
+
+.error {
+  color: red;
+  font-size: 0.8rem;
+}

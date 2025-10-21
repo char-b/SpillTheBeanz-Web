@@ -1,0 +1,329 @@
+{
+  "Admin": [
+    {
+      "id": 1,
+      "name": "Emma Smith",
+      "email_address": "emmasmith@cafe.com",
+      "password_hash": "$2a$11$S4BEUhINC85G4gUOFZbf4eeXZwDadXUkzTYjyeB.ez8uoEAL2KqYi"
+    },
+    {
+      "id": 2,
+      "name": "Claire Smith",
+      "email_address": "claire@cafe.com",
+      "password_hash": "$2a$11$CmHpsFtC1baF59LUXuWAbOBt3x9rYKAXuO9YeY44KzVjitUQJd/rO"
+    }
+  ],
+  "Customers": [
+    {
+      "id": 1,
+      "customer_name": "John Doe",
+      "email": "john@example.com",
+      "phone_number": "1234567890",
+      "password_hash": "hashedPassword1",
+      "address": "123 Coffee Lane"
+    },
+    {
+      "id": 2,
+      "customer_name": "Jane Doe",
+      "email": "jane@example.com",
+      "phone_number": "0987654321",
+      "password_hash": "hashedPassword2",
+      "address": "456 Espresso St"
+    },
+    {
+      "id": 3,
+      "customer_name": "Charity Moyo",
+      "email": "cahrityyy@example.com",
+      "phone_number": "0765432109",
+      "password_hash": "hashedPassword3",
+      "address": "789 Bean Blvd"
+    }
+  ],
+  "CafeTables": [
+    {
+      "id": 1,
+      "table_number": "T1",
+      "capacity": 2,
+      "location_description": "Window-side table"
+    },
+    {
+      "id": 2,
+      "table_number": "T2",
+      "capacity": 4,
+      "location_description": "Center of the room"
+    },
+    {
+      "id": 3,
+      "table_number": "T3",
+      "capacity": 6,
+      "location_description": "Patio area"
+    }
+  ],
+  "TableReservations": [
+    {
+      "id": 1,
+      "customer_email": "john@example.com",
+      "table_id": 1,
+      "reservation_date": "2025-06-09",
+      "start_time": "18:00:00",
+      "party_size": 2,
+      "special_requests": "Birthday setup"
+    },
+    {
+      "id": 2,
+      "customer_email": "jane@example.com",
+      "table_id": 2,
+      "reservation_date": "2025-06-10",
+      "start_time": "12:00:00",
+      "party_size": 3,
+      "special_requests": null
+    },
+    {
+      "id": 3,
+      "customer_email": "cahrityyy@example.com",
+      "table_id": 1,
+      "reservation_date": "2025-07-09",
+      "start_time": "18:00:00",
+      "party_size": 2,
+      "special_requests": "Birthday setup"
+    }
+  ],
+  "Promotions": [
+    {
+      "id": 1,
+      "admin_id": 1,
+      "promo_name": "Summer Special",
+      "promo_description": "10% off on all beverages",
+      "discount_type": "Percentage",
+      "discount_value": 10.00,
+      "start_date": "2025-06-01",
+      "end_date": "2025-06-30",
+      "min_order_amount": 5.00,
+      "applicable_category": "Beverage",
+      "status": "Active"
+    },
+    {
+      "id": 2,
+      "admin_id": 2,
+      "promo_name": "Dessert Deal",
+      "promo_description": "Flat $1 off desserts",
+      "discount_type": "Flat",
+      "discount_value": 1.00,
+      "start_date": "2025-06-01",
+      "end_date": "2025-06-20",
+      "min_order_amount": 0.00,
+      "applicable_category": "Dessert",
+      "status": "Active"
+    }
+  ],
+  "CustomerPromotions": [
+    {
+      "id": 1,
+      "customer_id": 1,
+      "promotion_id": 1
+    },
+    {
+      "id": 2,
+      "customer_id": 2,
+      "promotion_id": 2
+    }
+  ],
+  "Orders": [
+    {
+      "id": 1,
+      "customer_id": 1,
+      "order_type": "instore",
+      "total_amount": 15.00,
+      "discount_amount": 1.50,
+      "tax_amount": 1.20,
+      "final_amount": 14.70,
+      "special_instructions": "No onions",
+      "reservation_id": 1
+    },
+    {
+      "id": 2,
+      "customer_id": 2,
+      "order_type": "online",
+      "total_amount": 8.00,
+      "discount_amount": 0.00,
+      "tax_amount": 0.64,
+      "final_amount": 8.64,
+      "special_instructions": null,
+      "reservation_id": null
+    }
+  ],
+  "OrderItems": [
+    {
+      "id": 1,
+      "order_id": 1,
+      "item_id": 1,
+      "quantity": 1,
+      "unit_price": 3.50,
+      "special_requests": "Extra hot"
+    },
+    {
+      "id": 2,
+      "order_id": 1,
+      "item_id": 3,
+      "quantity": 1,
+      "unit_price": 7.25,
+      "special_requests": null
+    },
+    {
+      "id": 3,
+      "order_id": 2,
+      "item_id": 2,
+      "quantity": 1,
+      "unit_price": 5.00,
+      "special_requests": "Extra cream"
+    }
+  ],
+  "Payments": [
+    {
+      "id": 1,
+      "order_id": 1,
+      "payment_method": "Credit Card",
+      "payment_amount": 14.70,
+      "payment_status": "Completed",
+      "transaction_reference": "TXN123456"
+    },
+    {
+      "id": 2,
+      "order_id": 2,
+      "payment_method": "Cash",
+      "payment_amount": 8.64,
+      "payment_status": "Completed",
+      "transaction_reference": "TXN654321"
+    }
+  ],
+  "Menu": [
+    {
+      "id": 1,
+      "image_url": "https://raw.githubusercontent.com/Mickey3703/Spill-the-beanz-/DaniyaalMallik/public/images/MenuItemsNB/cappucino.png",
+      "item_name": "Cappucino",
+      "category": "Hot Coffee",
+      "description": "A bold espresso with steamed milk and a rich, velvety foam top.",
+      "price": 43.00
+    },
+    {
+      "id": 2,
+      "image_url": "https://raw.githubusercontent.com/Mickey3703/Spill-the-beanz-/DaniyaalMallik/public/images/MenuItemsNB/latte.png",
+      "item_name": "Latte",
+      "category": "Hot Coffee",
+      "description": "Smooth espresso blended with creamy steamed milk for a mellow pick-me-up.",
+      "price": 43.00
+    },
+    {
+      "id": 3,
+      "image_url": "https://raw.githubusercontent.com/Mickey3703/Spill-the-beanz-/DaniyaalMallik/public/images/MenuItemsNB/americano.png",
+      "item_name": "Americano",
+      "category": "Hot Coffee",
+      "description": "A rich espresso diluted with hot water for a bold, smooth sip.",
+      "price": 37.00
+    },
+    {
+      "id": 4,
+      "image_url": "https://raw.githubusercontent.com/Mickey3703/Spill-the-beanz-/DaniyaalMallik/public/images/MenuItemsNB/espresso.png",
+      "item_name": "Espresso",
+      "category": "Hot Coffee",
+      "description": "Pure, intense coffee flavor in a small but mighty shot.",
+      "price": 32.00
+    },
+    {
+      "id": 5,
+      "image_url": "https://raw.githubusercontent.com/Mickey3703/Spill-the-beanz-/DaniyaalMallik/public/images/MenuItemsNB/mocha.png",
+      "item_name": "Mocha",
+      "category": "Hot Coffee",
+      "description": "A luscious fusion of espresso, steamed milk, and indulgent chocolate",
+      "price": 48.00
+    },
+    {
+      "id": 6,
+      "image_url": "https://raw.githubusercontent.com/Mickey3703/Spill-the-beanz-/DaniyaalMallik/public/images/MenuItemsNB/flatwhite.png",
+      "item_name": "Flat White",
+      "category": "Hot Coffee",
+      "description": "Strong espresso with a silky milk texture for perfect balance.",
+      "price": 44.00
+    },
+    {
+      "id": 7,
+      "image_url": "https://raw.githubusercontent.com/Mickey3703/Spill-the-beanz-/DaniyaalMallik/public/images/MenuItemsNB/cortado.png",
+      "item_name": "Cortado",
+      "category": "Hot Coffee",
+      "description": "Espresso softened with an equal part of warm milk – smooth and bold.",
+      "price": 40.00
+    },
+    {
+      "id": 8,
+      "image_url": "https://raw.githubusercontent.com/Mickey3703/Spill-the-beanz-/DaniyaalMallik/public/images/MenuItemsNB/macchiato.png",
+      "item_name": "Macchiato",
+      "category": "Hot Coffee",
+      "description": "A shot of espresso topped with a dollop of foam – strong and simple.",
+      "price": 43.00
+    },
+    {
+      "id": 9,
+      "image_url": "https://raw.githubusercontent.com/Mickey3703/Spill-the-beanz-/DaniyaalMallik/public/images/MenuItemsNB/hotchocolate.png",
+      "item_name": "Hot Chocolate",
+      "category": "Hot Drinks",
+      "description": "Rich, creamy, and comforting – a chocolate lover's dream.",
+      "price": 46.00
+    },
+    {
+      "id": 10,
+      "image_url": "https://raw.githubusercontent.com/Mickey3703/Spill-the-beanz-/DaniyaalMallik/public/images/MenuItemsNB/chailatte.png",
+      "item_name": "Chai Latte",
+      "category": "Hot Drinks",
+      "description": "Spiced black tea with frothy milk – sweet, spicy, and warming.",
+      "price": 46.00
+    },
+    {
+      "id": 11,
+      "image_url": "https://raw.githubusercontent.com/Mickey3703/Spill-the-beanz-/DaniyaalMallik/public/images/MenuItemsNB/icedcoffee.png",
+      "item_name": "Iced Coffee",
+      "category": "Cold Coffee",
+      "description": "Freshly brewed coffee poured over ice – simple and energizing.",
+      "price": 35.00
+    },
+    {
+      "id": 12,
+      "image_url": "https://raw.githubusercontent.com/Mickey3703/Spill-the-beanz-/DaniyaalMallik/public/images/MenuItemsNB/icedlatte.png",
+      "item_name": "Iced Latte",
+      "category": "Cold Coffee",
+      "description": "Smooth espresso with cold milk over ice – refreshing and creamy.",
+      "price": 38.00
+    },
+    {
+      "id": 13,
+      "image_url": "https://raw.githubusercontent.com/Mickey3703/Spill-the-beanz-/DaniyaalMallik/public/images/MenuItemsNB/icedmocha.png",
+      "item_name": "Iced Mocha",
+      "category": "Cold Coffee",
+      "description": "Chocolatey espresso with cold milk and ice – decadent and cool.",
+      "price": 42.00
+    },
+    {
+      "id": 14,
+      "image_url": "https://raw.githubusercontent.com/Mickey3703/Spill-the-beanz-/DaniyaalMallik/public/images/MenuItemsNB/caramelfrappe.png",
+      "item_name": "Caramel Frappe",
+      "category": "Cold Drinks",
+      "description": "Blended coffee with caramel syrup and whipped cream – sweet treat.",
+      "price": 48.00
+    },
+    {
+      "id": 15,
+      "image_url": "https://raw.githubusercontent.com/Mickey3703/Spill-the-beanz-/DaniyaalMallik/public/images/MenuItemsNB/caramelmacchiato.png",
+      "item_name": "Caramel Macchiato",
+      "category": "Cold Drinks",
+      "description": "Espresso with cold milk and caramel drizzle – rich and layered.",
+      "price": 48.00
+    },
+    {
+      "id": 16,
+      "image_url": "https://raw.githubusercontent.com/Mickey3703/Spill-the-beanz-/DaniyaalMallik/public/images/MenuItemsNB/caramelicedlatte.png",
+      "item_name": "Caramel Iced Latte",
+      "category": "Cold Drinks",
+      "description": "Iced latte with a sweet caramel twist – smooth and tasty.",
+      "price": 48.00
+    }
+  ]
+}
